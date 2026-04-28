@@ -1,0 +1,7 @@
+{
+  "nombre": "Hugo",
+  "apellidos": "Garcia",
+  "nickname": "hugo_player",
+  "password": "player_pass",
+  "email": "hugo@example.com"
+}
