@@ -1,6 +1,6 @@
 # Proyecto secundario — Aplicación Angular con backend y sockets
 
-Proyecto de desarrollo con Angular y TypeScript que incluye cliente web, backend y servidor de sockets. Forma parte de las prácticas y proyectos de Ian Fuentes Bastida durante su formación en desarrollo de aplicaciones.
+Proyecto de desarrollo con Angular y TypeScript que incluye cliente web, backend y servidor de sockets.
 
 ## Tecnologías
 
@@ -31,6 +31,4 @@ ng build
 
 Las partes de servidor (`backend/` y `socket-server/`) deben ejecutarse por separado según su propia configuración.
 
-## Autor
 
-Ian Fuentes Bastida — [GitHub](https://github.com/ianfb37)
